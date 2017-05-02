@@ -26,6 +26,11 @@ Tietokanta pitää sisällään henkilön tietoja jota haetaan, poistetaan tai m
 ENGINE = InnoDB```
 
 ![Aloitussivu](https://github.com/lahjo/javaEE/blob/master/Kuvat/home.PNG)
+![Henkilöhaku](https://github.com/lahjo/javaEE/blob/master/Kuvat/filter.png)
+![Tietojen muokkaus](https://github.com/lahjo/javaEE/blob/master/Kuvat/edit.PNG)
+![Henkilön lisääminen](https://github.com/lahjo/javaEE/blob/master/Kuvat/add.PNG)
+![Api nimi haku](https://github.com/lahjo/javaEE/blob/master/Kuvat/api-name.PNG)
+![Api henkilötunnus haku](https://github.com/lahjo/javaEE/blob/master/Kuvat/api-snn-filter.PNG)
 
 --------------------------------------------------------------------------------------------------------------------
 ### Jatkokehitys
