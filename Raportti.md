@@ -26,7 +26,7 @@ Tietokanta pitää sisällään henkilön tietoja jota haetaan, poistetaan tai m
 ENGINE = InnoDB```
 
 
-sdfghjk
+
 --------------------------------------------------------------------------------------------------------------------
 ### Jatkokehitys
 
