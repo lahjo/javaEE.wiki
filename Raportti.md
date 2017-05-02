@@ -50,6 +50,7 @@ Apin on myös toteutettu henkilöhaku henkilötunnuksen perusteella. Url: henkil
 Jatkokehityksenä voisi olla kirjautumis ominaisuus järjestelmään. Ohjelmistoon olisi hyvä lisätä asetuskohta josta voisi määritellä asetuksia kuten onko api toiminnassa vai ei sekä luoda apille oma apikey.
 
 Apia voisi laajentaa niin että se käyttäisi apikey:tä sekä olisi rajapintoja henkilön lisäämiseen, poistamiseen ja muokkaamiseen. Tämä ominaisuus ei olisi hankala toteutaa ja vaatisi vain hieman logiikan tekemistä ja controlleriin lisättäisiin uusia polkuja.
+
 --------------------------------------------------------------------------------------------------------------------
 ### Loppuajatukset
 
