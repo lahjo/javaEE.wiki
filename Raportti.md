@@ -25,7 +25,7 @@ Tietokanta pitää sisällään henkilön tietoja jota haetaan, poistetaan tai m
   UNIQUE INDEX `henkilotunnus_UNIQUE` (`henkilotunnus` ASC))
 ENGINE = InnoDB```
 
-
+![Aloitussivu](https://github.com/lahjo/javaEE/blob/master/Kuvat/home.PNG)
 
 --------------------------------------------------------------------------------------------------------------------
 ### Jatkokehitys
