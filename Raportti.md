@@ -39,10 +39,10 @@ Henkilön tietoja voidaan muokata lomakkeen avulla. Samassa näkymässä henkil�
 Uusia henkilöitä voidaan lisätä käyttäen kuvan mukaista lomaketta. Lomakkeeseen syötetään vaadittavat tiedot, jotka tallennetaan tietokantaan.
 ![Henkilön lisääminen](https://github.com/lahjo/javaEE/blob/master/Kuvat/add.PNG)
 
-Ohjelmaan on toteutettu haku api, jonka avulla henkilöitä voidaan hakea tietokannasta. Alla olevassa kuvassa henkilö on haettu nimen perusteella. url: henkilorekisteri/api/{nimi}
+Ohjelmaan on toteutettu haku api, jonka avulla henkilöitä voidaan hakea tietokannasta. Alla olevassa kuvassa henkilö on haettu nimen perusteella. Url: henkilorekisteri/api/{nimi}
 ![Api nimi haku](https://github.com/lahjo/javaEE/blob/master/Kuvat/api-name.PNG)
 
-. url: henkilorekisteri/api/henkilotunnus/{henkilötunnus}
+Apin on myös toteutettu henkilöhaku henkilötunnuksen perusteella. Url: henkilorekisteri/api/henkilotunnus/{henkilötunnus}
 ![Api henkilötunnus haku](https://github.com/lahjo/javaEE/blob/master/Kuvat/api-snn-filter.PNG)
 
 --------------------------------------------------------------------------------------------------------------------
