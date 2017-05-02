@@ -1,5 +1,5 @@
 ### Ohjelma lyhyesti
-Ohjelmalla on mahdollisuus pitää yllä henkilörekisteriä, joka on suunnattu enemmän henkilöstö tietojen ylläpitoon. Ohjelmaan voi lisätä sekä poistaa henkilöitä ja päivitää heidän tietojaan. Ohjelmaan on myös lisätty api rajapinta joka mahdollistaa kyseisen henkilörekisterin käyttön myös muissa ohjelmissa.
+Ohjelmalla on mahdollista pitää yllä henkilörekisteriä, joka on suunnattu enemmän henkilöstö tietojen ylläpitoon. Ohjelmaan voi lisätä sekä poistaa henkilöitä ja päivittää heidän tietojaan. Ohjelmaan on myös lisätty api rajapinta joka mahdollistaa kyseisen henkilörekisterin käytön myös muissa ohjelmissa.
 
 --------------------------------------------------------------------------------------------------------------------
 ### Asennus & Järjestelmä vaatimukset
