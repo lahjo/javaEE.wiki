@@ -9,6 +9,8 @@ Ohjelma vaatii MySQL tietokannan jotta ohjelmisto saataisiin toimimaan. Tietokan
 
 --------------------------------------------------------------------------------------------------------------------
 ### Ohjelmisto & Toiminta
+Tietokanta pitää sisällään henkilön tietoja jota haetaan, poistetaan tai muokataan ohjelmassa. Kanta on hyvin yksinkertainen ja sisältää vain yhden taulun.
+
 ```CREATE TABLE IF NOT EXISTS `henkilorekisteri`.`henkilot` (
   `id` INT NOT NULL AUTO_INCREMENT,
   `etunimi` VARCHAR(45) NOT NULL,
@@ -23,6 +25,8 @@ Ohjelma vaatii MySQL tietokannan jotta ohjelmisto saataisiin toimimaan. Tietokan
   UNIQUE INDEX `henkilotunnus_UNIQUE` (`henkilotunnus` ASC))
 ENGINE = InnoDB```
 
+
+sdfghjk
 --------------------------------------------------------------------------------------------------------------------
 ### Jatkokehitys
 
