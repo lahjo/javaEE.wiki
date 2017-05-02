@@ -1,1 +1,1 @@
-Welcome to the javaEE wiki!
+[Loppuraportti](https://github.com/lahjo/javaEE/wiki/Raportti)
