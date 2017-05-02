@@ -25,11 +25,22 @@ Tietokanta pitää sisällään henkilön tietoja jota haetaan, poistetaan tai m
   UNIQUE INDEX `henkilotunnus_UNIQUE` (`henkilotunnus` ASC))
 ENGINE = InnoDB```
 
+Aloitussivulla listataan kaikki henkilöt, jotka löytyvät tietokannasta.
 ![Aloitussivu](https://github.com/lahjo/javaEE/blob/master/Kuvat/home.PNG)
+
+Henkilöitä voidaan suodattaa nimellä. Haku kenttään käy sekä suku- että etunimet.
 ![Henkilöhaku](https://github.com/lahjo/javaEE/blob/master/Kuvat/filter.png)
+
+Henkilön tietoja voidaan muokata lomakkeen avulla. Samassa näkymässä henkil voidaan myös poistaa mikäli painaa lomakkeen alakulmassa olevaa ruksia. Henkilötiedot haetaan tietokannasta henkilötunnuksen perusteella.
 ![Tietojen muokkaus](https://github.com/lahjo/javaEE/blob/master/Kuvat/edit.PNG)
+
+Uusia henkilöitä voidaan lisätä käyttäen kuvan mukaista lomaketta. Lomakkeeseen syötetään vaadittavat tiedot jotka tallennetaan tietokantaan.
 ![Henkilön lisääminen](https://github.com/lahjo/javaEE/blob/master/Kuvat/add.PNG)
+
+
 ![Api nimi haku](https://github.com/lahjo/javaEE/blob/master/Kuvat/api-name.PNG)
+
+
 ![Api henkilötunnus haku](https://github.com/lahjo/javaEE/blob/master/Kuvat/api-snn-filter.PNG)
 
 --------------------------------------------------------------------------------------------------------------------
