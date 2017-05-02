@@ -9,6 +9,8 @@ Ohjelma vaatii MySQL tietokannan jotta ohjelmisto saataisiin toimimaan. Tietokan
 
 --------------------------------------------------------------------------------------------------------------------
 ### Ohjelmisto & Toiminta
+Ohjelmisto on toteutettu kolmikerros arkkitehtuurilla jossa käytetään springin mvc ratkaisua. Tietokantaa käytetään DAO luokan kautta, ohjelmisto hyödyntää controllereita oikean sivun määrittelyssä ja asetuksille on oma konfiguraatio tiedosto.
+
 Tietokanta pitää sisällään henkilön tietoja jota haetaan, poistetaan tai muokataan ohjelmassa. Kanta on hyvin yksinkertainen ja sisältää vain yhden taulun.
 
 > CREATE TABLE IF NOT EXISTS `henkilorekisteri`.`henkilot` (
@@ -53,4 +55,8 @@ Apia voisi laajentaa niin että se käyttäisi apikey:tä sekä olisi rajapintoj
 
 --------------------------------------------------------------------------------------------------------------------
 ### Loppuajatukset
+Projektityö onnistui mielestäni hyvin ja toteutus vastaa kutakuinkin suunniteltua lopputulosata. Joitain asioita on jätetty pois ajan puutteen vuoksi.
 
+Ryhmätyöskentely projektissa alkoi hyvin, mutta pari jonka kanssa tein projektia jätättäyityi pois kesken kaiken alkuvaiheessa joten jouduin teemään projektin loppujen lopuksi yksin.
+
+Tunteja käytetty kokonaisuudessaan projektiin n.70h
