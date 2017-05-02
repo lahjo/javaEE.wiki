@@ -3,9 +3,9 @@ Ohjelmalla on mahdollista pitää yllä henkilörekisteriä, joka on suunnattu e
 
 --------------------------------------------------------------------------------------------------------------------
 ### Asennus & Järjestelmä vaatimukset
-Java projekti on tehty spring mvc käyttäen ja tarvittavien jar paketienhallinta on toteutettu maven:llä. Ohjelmistoa joutuu ajamaan esim eclipse:ssä jossa käytetään esimerkiksi tomcat serveriä tai springin omassa tool suite työkalussa jossa on valmiina määritelty serveri. Tarvittavat jar paketit pystytään latamaan/päivittämään maven:llä.
+Java projekti on tehty spring mvc käyttäen ja tarvittavien jar pakettienhallinta on toteutettu maven:llä. Ohjelmistoa joutuu ajamaan esim eclipse:ssä jossa käytetään esimerkiksi tomcat serveriä tai springin omassa tool suite työkalussa jossa on valmiina määritelty serveri. Tarvittavat jar paketit pystytään latamaan/päivittämään maven:llä.
 
-Ohjelma vaatii MySQL tietokannan jotta ohjelmisto saataisiin toimimaan. Tietokannan tiedot löytyvät "Ohjelmisto & Toiminta" osiosta.
+Ohjelma vaatii MySQL tietokannan jotta ohjelmisto saataisiin toimimaan. Tietokannan luontilause löytyy "Ohjelmisto & Toiminta" osiosta.
 
 --------------------------------------------------------------------------------------------------------------------
 ### Ohjelmisto & Toiminta
@@ -29,7 +29,7 @@ Tietokanta pitää sisällään henkilön tietoja jota haetaan, poistetaan tai m
 
 
 
-Aloitussivulla listataan kaikki henkilöt, jotka löytyvät tietokannasta. Sivulla voidaan joko hakea henkilitä käyttäen haku toimintoa tai muokata henkilöiden tietoja.
+Aloitussivulla listataan kaikki henkilöt, jotka löytyvät tietokannasta. Sivulla voidaan joko hakea henkilöitä käyttäen haku toimintoa tai siirtyä henkilöiden muokkaus sivulle jossa voidaan päivittää henkilön tietoja.
 ![Aloitussivu](https://github.com/lahjo/javaEE/blob/master/Kuvat/home.PNG)
 
 Henkilöitä voidaan suodattaa nimen perusteella. Haku kenttään käy sekä suku- että etunimet.
