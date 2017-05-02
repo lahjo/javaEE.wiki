@@ -3,7 +3,7 @@ Ohjelmalla on mahdollisuus pitää yllä henkilörekisteriä, joka on suunnattu 
 
 --------------------------------------------------------------------------------------------------------------------
 ### Asennus & Järjestelmä vaatimukset
-Java projekti on tehty spring mvc käyttäen ja tarvittavien jar tiedostojen hallinta on toteuettu maven:llä. Ohjelmistoa joutuu ajamaan esim eclipse:ssä tai springin omassa IDE:ssä koska war tiedostoa kyseisestä projektista ei ole luotu.
+Java projekti on tehty spring mvc käyttäen ja tarvittavien jar paketienhallinta on toteutettu maven:llä. Ohjelmistoa joutuu ajamaan esim eclipse:ssä tai springin omassa tool suite työkalussa, koska war tiedostoa kyseisestä projektista ei ole luotu. Tarvittavat jar paketit pystytään latamaan/päivittämään maven:llä.
 
 --------------------------------------------------------------------------------------------------------------------
 ### Ohjelmisto & Toiminta
