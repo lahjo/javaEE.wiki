@@ -25,7 +25,7 @@ Tietokanta pitää sisällään henkilön tietoja jota haetaan, poistetaan tai m
 >   UNIQUE INDEX `henkilotunnus_UNIQUE` (`henkilotunnus` ASC))
 > ENGINE = InnoDB
 
-(\)
+\
 
 Aloitussivulla listataan kaikki henkilöt, jotka löytyvät tietokannasta. Sivulla voidaan joko hakea henkilitä käyttäen haku toimintoa tai muokata henkilöiden tietoja.
 ![Aloitussivu](https://github.com/lahjo/javaEE/blob/master/Kuvat/home.PNG)
