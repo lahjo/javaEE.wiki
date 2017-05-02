@@ -3,11 +3,11 @@ Ohjelmalla on mahdollisuus pitää yllä henkilörekisteriä, joka on suunnattu 
 
 --------------------------------------------------------------------------------------------------------------------
 ### Asennus & Järjestelmä vaatimukset
-Java projekti on tehty spring mvc käyttäen ja tarvittavien jar tiedostojen hallinta on toteuettu maven:llä. Ohjelmistoa joutuu ajamaan esim eclipse:ssä tai springin omassa IDE:ssä koska war tiedostoa kyseisestä prjektista ei ole luotu.
+Java projekti on tehty spring mvc käyttäen ja tarvittavien jar tiedostojen hallinta on toteuettu maven:llä. Ohjelmistoa joutuu ajamaan esim eclipse:ssä tai springin omassa IDE:ssä koska war tiedostoa kyseisestä projektista ei ole luotu.
 
 --------------------------------------------------------------------------------------------------------------------
 ### Ohjelmisto & Toiminta
-Ohjelma ja luokat on pyritty rakentamaan palapemiäisiksi osiksi, jotta ylläpitäminen ja mahdollinen ohjelman osan poistaminen tai päivittäminen olisi helpompaa.
+Ohjelmisto on rakennettu käyttäen kolmikerros arkkitehtuuria, jolloin ylläpitäminen ja ohjelmiston päivittäminen olisi jatkokehityksen kannalta helpompaa.
 
 ![code map](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/codeMap.png)
 
