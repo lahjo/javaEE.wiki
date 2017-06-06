@@ -57,6 +57,4 @@ Apia voisi laajentaa niin että se käyttäisi apikey:tä sekä olisi rajapintoj
 ### Loppuajatukset
 Projektityö onnistui mielestäni hyvin ja toteutus vastaa kutakuinkin suunniteltua lopputulosata. Joitain asioita on jätetty pois ajan puutteen vuoksi.
 
-Ryhmätyöskentely projektissa alkoi hyvin, mutta pari jonka kanssa tein projektia jätättäytyi pois keskenkaiken alkuvaiheessa joten jouduin tekemään projektin loppujenlopuksi yksin.
-
 Tunteja käytetty kokonaisuudessaan projektiin n.70h
